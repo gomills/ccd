@@ -1,0 +1,1 @@
+int process_dump(int n_columns);
